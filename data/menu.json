@@ -1,0 +1,18 @@
+{
+  "headline": "STUDY STARK",
+  "menu": [
+    {
+      "label": "Open StudyStark",
+      "icon": "school",
+      "data": {
+        "type": "pages",
+        "items": [
+          {
+            "title": "StudyStark Website",
+            "action": "link:https://studystark.cc/"
+          }
+        ]
+      }
+    }
+  ]
+}
